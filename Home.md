@@ -4,3 +4,6 @@ The Workbook activity makes it easy to create rich content, organised into chapt
 This allows learners to navigate and work through content easily, answering questions as they go.
 
 Workbook questions are reviewed and graded in an iterative manner by assessors, allowing learners to improve on their answers. Learners and assessors can also leave comments on a page.
+
+**Supported versions**
+* 2.9
